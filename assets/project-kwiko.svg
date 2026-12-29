@@ -1,0 +1,104 @@
+<svg width="580" height="232" viewBox="0 0 580 232" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KWIKO — Vision-AI Hyperlocal Storefront Concept">
+  <defs>
+    <linearGradient id="pbg_404" x1="0" y1="0" x2="580" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="55%" stop-color="#0A1026"/>
+      <stop offset="100%" stop-color="#060A1B"/>
+    </linearGradient>
+    <radialGradient id="pglow_404" cx="82%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#060A1B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pborder_404" x1="0" y1="0" x2="580" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="pbar_404" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="pg_404" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="pclip_404">
+      <rect x="0" y="0" width="580" height="232" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pclip_404)">
+    <rect width="580" height="232" fill="url(#pbg_404)"/>
+    <rect width="580" height="232" fill="url(#pglow_404)"/>
+    <!-- Subtle tech dot pattern -->
+    <g opacity="0.16" fill="#C084FC">
+      <circle cx="28" cy="28" r="0.9"/><circle cx="28" cy="66" r="0.9"/><circle cx="28" cy="104" r="0.9"/><circle cx="28" cy="142" r="0.9"/><circle cx="28" cy="180" r="0.9"/><circle cx="28" cy="218" r="0.9"/><circle cx="66" cy="28" r="0.9"/><circle cx="66" cy="66" r="0.9"/><circle cx="66" cy="104" r="0.9"/><circle cx="66" cy="142" r="0.9"/><circle cx="66" cy="180" r="0.9"/><circle cx="66" cy="218" r="0.9"/><circle cx="104" cy="28" r="0.9"/><circle cx="104" cy="66" r="0.9"/><circle cx="104" cy="104" r="0.9"/><circle cx="104" cy="142" r="0.9"/><circle cx="104" cy="180" r="0.9"/><circle cx="104" cy="218" r="0.9"/><circle cx="142" cy="28" r="0.9"/><circle cx="142" cy="66" r="0.9"/><circle cx="142" cy="104" r="0.9"/><circle cx="142" cy="142" r="0.9"/><circle cx="142" cy="180" r="0.9"/><circle cx="142" cy="218" r="0.9"/><circle cx="180" cy="28" r="0.9"/><circle cx="180" cy="66" r="0.9"/><circle cx="180" cy="104" r="0.9"/><circle cx="180" cy="142" r="0.9"/><circle cx="180" cy="180" r="0.9"/><circle cx="180" cy="218" r="0.9"/><circle cx="218" cy="28" r="0.9"/><circle cx="218" cy="66" r="0.9"/><circle cx="218" cy="104" r="0.9"/><circle cx="218" cy="142" r="0.9"/><circle cx="218" cy="180" r="0.9"/><circle cx="218" cy="218" r="0.9"/><circle cx="256" cy="28" r="0.9"/><circle cx="256" cy="66" r="0.9"/><circle cx="256" cy="104" r="0.9"/><circle cx="256" cy="142" r="0.9"/><circle cx="256" cy="180" r="0.9"/><circle cx="256" cy="218" r="0.9"/><circle cx="294" cy="28" r="0.9"/><circle cx="294" cy="66" r="0.9"/><circle cx="294" cy="104" r="0.9"/><circle cx="294" cy="142" r="0.9"/><circle cx="294" cy="180" r="0.9"/><circle cx="294" cy="218" r="0.9"/><circle cx="332" cy="28" r="0.9"/><circle cx="332" cy="66" r="0.9"/><circle cx="332" cy="104" r="0.9"/><circle cx="332" cy="142" r="0.9"/><circle cx="332" cy="180" r="0.9"/><circle cx="332" cy="218" r="0.9"/><circle cx="370" cy="28" r="0.9"/><circle cx="370" cy="66" r="0.9"/><circle cx="370" cy="104" r="0.9"/><circle cx="370" cy="142" r="0.9"/><circle cx="370" cy="180" r="0.9"/><circle cx="370" cy="218" r="0.9"/><circle cx="408" cy="28" r="0.9"/><circle cx="408" cy="66" r="0.9"/><circle cx="408" cy="104" r="0.9"/><circle cx="408" cy="142" r="0.9"/><circle cx="408" cy="180" r="0.9"/><circle cx="408" cy="218" r="0.9"/><circle cx="446" cy="28" r="0.9"/><circle cx="446" cy="66" r="0.9"/><circle cx="446" cy="104" r="0.9"/><circle cx="446" cy="142" r="0.9"/><circle cx="446" cy="180" r="0.9"/><circle cx="446" cy="218" r="0.9"/><circle cx="484" cy="28" r="0.9"/><circle cx="484" cy="66" r="0.9"/><circle cx="484" cy="104" r="0.9"/><circle cx="484" cy="142" r="0.9"/><circle cx="484" cy="180" r="0.9"/><circle cx="484" cy="218" r="0.9"/><circle cx="522" cy="28" r="0.9"/><circle cx="522" cy="66" r="0.9"/><circle cx="522" cy="104" r="0.9"/><circle cx="522" cy="142" r="0.9"/><circle cx="522" cy="180" r="0.9"/><circle cx="522" cy="218" r="0.9"/><circle cx="560" cy="28" r="0.9"/><circle cx="560" cy="66" r="0.9"/><circle cx="560" cy="104" r="0.9"/><circle cx="560" cy="142" r="0.9"/><circle cx="560" cy="180" r="0.9"/><circle cx="560" cy="218" r="0.9"/>
+    </g>
+    <circle cx="9.8" cy="28.2" r="1.00" fill="#C4B5FD" opacity="0.37"/>
+  <circle cx="552.0" cy="12.6" r="1.00" fill="#67E8F9" opacity="0.34"/>
+  <circle cx="567.8" cy="151.1" r="0.70" fill="#93C5FD" opacity="0.75"><animate attributeName="opacity" values="0.75;0.19;0.75" dur="3.8s" begin="3.0s" repeatCount="indefinite"/></circle>
+  <circle cx="321.7" cy="67.9" r="1.35" fill="#93C5FD" opacity="0.66"/>
+  <circle cx="50.1" cy="66.8" r="0.70" fill="#67E8F9" opacity="0.77"/>
+  <circle cx="347.7" cy="126.2" r="1.35" fill="#F8FAFC" opacity="0.60"/>
+  <circle cx="394.8" cy="98.4" r="1.35" fill="#67E8F9" opacity="0.43"/>
+  <circle cx="119.1" cy="17.3" r="0.70" fill="#67E8F9" opacity="0.91"/>
+  <circle cx="161.3" cy="72.0" r="0.70" fill="#DDD6FE" opacity="0.88"/>
+  <circle cx="113.2" cy="26.5" r="1.00" fill="#C4B5FD" opacity="0.55"><animate attributeName="opacity" values="0.55;0.14;0.55" dur="3.7s" begin="1.6s" repeatCount="indefinite"/></circle>
+  <circle cx="561.1" cy="57.0" r="0.70" fill="#DDD6FE" opacity="0.41"/>
+  <circle cx="554.6" cy="153.3" r="0.70" fill="#F8FAFC" opacity="0.34"/>
+  <circle cx="436.7" cy="179.2" r="1.35" fill="#67E8F9" opacity="0.79"><animate attributeName="opacity" values="0.79;0.20;0.79" dur="4.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="386.5" cy="111.1" r="1.35" fill="#67E8F9" opacity="0.41"/>
+  <circle cx="386.8" cy="99.5" r="1.35" fill="#C4B5FD" opacity="0.51"/>
+  <circle cx="342.2" cy="86.3" r="0.70" fill="#E0E7FF" opacity="0.65"/>
+  <circle cx="11.5" cy="31.3" r="0.70" fill="#F8FAFC" opacity="0.36"><animate attributeName="opacity" values="0.36;0.12;0.36" dur="4.5s" begin="2.9s" repeatCount="indefinite"/></circle>
+  <path d="M445.8,87.3 L446.8,90.8 L450.3,91.8 L446.8,92.8 L445.8,96.4 L444.8,92.8 L441.2,91.8 L444.8,90.8 Z" fill="#C4B5FD" opacity="0.72"><animate attributeName="opacity" values="0.78;0.2;0.78" dur="4.9s" begin="2.1s" repeatCount="indefinite"/></path>
+  <path d="M399.9,141.2 L401.4,146.6 L406.9,148.1 L401.4,149.7 L399.9,155.1 L398.4,149.7 L392.9,148.1 L398.4,146.6 Z" fill="#67E8F9" opacity="0.72"><animate attributeName="opacity" values="0.78;0.2;0.78" dur="3.7s" begin="2.8s" repeatCount="indefinite"/></path>
+
+    <!-- Unique Project Illustration Motif (Right Half) -->
+    <g filter="url(#pg_404)">
+      
+      <g opacity="0.9">
+        <rect x="412" y="64" width="112" height="106" rx="8" fill="#8B5CF6" fill-opacity="0.06" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 5"/>
+        <g stroke="#C4B5FD" stroke-width="2.2" fill="none">
+          <path d="M406,86 L406,58 L434,58"/>
+          <path d="M502,58 L530,58 L530,86"/>
+          <path d="M406,148 L406,176 L434,176"/>
+          <path d="M502,176 L530,176 L530,148"/>
+        </g>
+        <circle cx="468" cy="117" r="28" stroke="#67E8F9" stroke-opacity="0.72" stroke-width="1.4" fill="none"/>
+        <circle cx="468" cy="117" r="11" fill="#A78BFA" fill-opacity="0.28" stroke="#E9D5FF" stroke-width="1.2"/>
+        <line x1="418" y1="117" x2="518" y2="117" stroke="#22D3EE" stroke-width="1.5" opacity="0.78">
+          <animateTransform attributeName="transform" type="translate" values="0,-40;0,40;0,-40" dur="4.2s" repeatCount="indefinite"/>
+        </line>
+      </g>
+    
+    </g>
+
+    <!-- Left Content Hierarchy -->
+    <text x="30" y="42" font-family="'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" letter-spacing="2.8" fill="#C084FC" opacity="0.92">
+      WORLD 04
+    </text>
+
+    <text x="30" y="102" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="33" font-weight="800" letter-spacing="2.5" fill="#F8FAFC">
+      KWIKO
+    </text>
+
+    <rect x="30" y="116" width="210" height="2.2" rx="1" fill="url(#pbar_404)"/>
+
+    <text x="30" y="146" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="12.8" fill="#CBD5E1">
+      Vision-AI Hyperlocal Storefront Concept
+    </text>
+
+    <!-- Status Pill -->
+    <rect x="30" y="176" width="168" height="28" rx="14" fill="#0B132B" fill-opacity="0.88" stroke="#C084FC" stroke-opacity="0.48"/>
+    <circle cx="46" cy="190" r="3" fill="#C084FC"/>
+    <text x="58" y="194" font-family="'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1.4" fill="#E2E8F0">
+      CONCEPT PROTOTYPE
+    </text>
+
+    <!-- Corner HUD tick -->
+    <path d="M548,18 L562,18 L562,32" stroke="#C084FC" stroke-opacity="0.6" stroke-width="1.4" fill="none"/>
+  </g>
+  <rect x="0.75" y="0.75" width="578.5" height="230.5" rx="15.5" stroke="url(#pborder_404)" stroke-width="1.2"/>
+</svg>

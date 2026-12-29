@@ -1,0 +1,22 @@
+<svg width="1200" height="68" viewBox="0 0 1200 68" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MY COMMAND CENTRE">
+  <defs>
+    <linearGradient id="hLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.85"/>
+      <stop offset="32%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hTitle" x1="0" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="60%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="14" width="4" height="36" rx="2" fill="#6366F1" opacity="0.9"/>
+  <text x="30" y="25" font-family="'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" letter-spacing="3.2" fill="#6366F1" opacity="0.9">
+    SECTION 03  //  LIVE GITHUB TELEMETRY
+  </text>
+  <text x="30" y="51" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="25" font-weight="750" letter-spacing="3.4" fill="url(#hTitle)">
+    MY COMMAND CENTRE
+  </text>
+  <line x1="12" y1="62" x2="1188" y2="62" stroke="url(#hLine)" stroke-width="1"/>
+</svg>

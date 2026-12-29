@@ -1,0 +1,11 @@
+<svg width="46" height="46" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LinkedIn">
+  <defs>
+    <radialGradient id="sg_linkedin" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#070B19" stop-opacity="0.96"/>
+    </radialGradient>
+  </defs>
+  <circle cx="23" cy="23" r="21" fill="url(#sg_linkedin)" stroke="#38BDF8" stroke-opacity="0.62" stroke-width="1.2"/>
+  <circle cx="23" cy="23" r="18" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="0.7" stroke-dasharray="3 4"/>
+  <path fill="#F8FAFC" transform="translate(12,12) scale(0.92)" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/>
+</svg>
