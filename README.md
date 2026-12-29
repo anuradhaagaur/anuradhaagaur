@@ -124,16 +124,7 @@ I enjoy taking rough ideas from concept to working prototypes — whether throug
 
 <br />
 
-<!-- ROW 2: CONTRIBUTION STREAK -->
-<img
-  src="https://streak-stats.demolab.com?user=anuradhaagaur&hide_border=true&border_radius=12&background=070B19&stroke=1E293B&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8"
-  width="68%"
-  alt="Anuradha Gaur's GitHub Contribution Streak"
-/>
-
-<br /><br />
-
-<!-- ROW 3: FULL-WIDTH ACTIVITY GRAPH -->
+<!-- ROW 2: FULL-WIDTH ACTIVITY GRAPH -->
 <img
   src="https://github-readme-activity-graph.vercel.app/graph?username=anuradhaagaur&bg_color=070B19&color=A78BFA&line=6366F1&point=22D3EE&area=true&area_color=8B5CF6&hide_border=true&radius=12"
   width="100%"
@@ -142,7 +133,7 @@ I enjoy taking rough ideas from concept to working prototypes — whether throug
 
 <br /><br />
 
-<!-- ROW 4: GITHUB TROPHIES -->
+<!-- ROW 3: GITHUB TROPHIES -->
 <sub><code>// ACHIEVEMENTS &amp; MILESTONES</code></sub>
 <br /><br />
 <img

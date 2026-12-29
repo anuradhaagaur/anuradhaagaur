@@ -33,7 +33,6 @@ python3 scripts/generate_assets.py
 During verification, the default public instances of `github-readme-stats.vercel.app` (HTTP 503 `DEPLOYMENT_PAUSED`) and `github-profile-trophy.vercel.app` (HTTP 402 `DEPLOYMENT_DISABLED`) were offline. This README uses verified live mirrors:
 
 - Stats & Languages: `github-readme-stats-fast.vercel.app`
-- Contribution Streak: `streak-stats.demolab.com`
 - Activity Graph: `github-readme-activity-graph.vercel.app`
 - GitHub Trophies: `github-profile-trophy-eight.vercel.app`
 - Typing Animation: `readme-typing-svg.demolab.com`
